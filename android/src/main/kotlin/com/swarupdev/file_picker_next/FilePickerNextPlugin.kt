@@ -1,4 +1,4 @@
-package com.example.file_picker_next
+package com.swarupdev.file_picker_next
 
 import android.app.Activity
 import android.content.ContentValues
@@ -32,8 +32,8 @@ class FilePickerNextPlugin : FlutterPlugin, MethodCallHandler, ActivityAware,
     private var activityBinding: ActivityPluginBinding? = null
 
     companion object {
-        private const val PICKER_CHANNEL = "com.example.file_picker_next/picker"
-        private const val DOWNLOAD_CHANNEL = "com.example.file_picker_next/download"
+        private const val PICKER_CHANNEL = "com.swarupdev.file_picker_next/picker"
+        private const val DOWNLOAD_CHANNEL = "com.swarupdev.file_picker_next/download"
         private const val PICK_DOCUMENT_REQUEST = 1001
     }
 

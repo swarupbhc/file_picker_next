@@ -9,9 +9,10 @@ import 'models/file_picker_type.dart';
 /// A file picker that complies with Google Play's Photo and Video Permissions policy.
 /// Uses Android Photo Picker for media and Storage Access Framework for documents.
 class FilePickerNext {
-  static const _platform = MethodChannel('com.example.file_picker_next/picker');
+  static const _platform =
+      MethodChannel('com.swarupdev.file_picker_next/picker');
   static const _downloadChannel =
-      MethodChannel('com.example.file_picker_next/download');
+      MethodChannel('com.swarupdev.file_picker_next/download');
 
   /// Convert platform file map to PickedFileInfo
   static PickedFileInfo? _fromPlatformFile(dynamic file) {

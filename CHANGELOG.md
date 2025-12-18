@@ -1,3 +1,8 @@
+## 0.1.1
+
+* Renamed Android package to `com.swarupdev.file_picker_next`.
+* Fixed Android build configuration (added missing `build.gradle` and `AndroidManifest.xml`).
+
 ## 0.1.0
 
 * Initial release

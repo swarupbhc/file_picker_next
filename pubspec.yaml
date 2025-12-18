@@ -1,6 +1,6 @@
 name: file_picker_next
 description: A Flutter plugin for picking files that complies with Google Play's Photo and Video Permissions policy. Uses Android Photo Picker and Storage Access Framework instead of requesting READ_MEDIA permissions.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/swarupbhc/file_picker_next
 repository: https://github.com/swarupbhc/file_picker_next
 
@@ -23,7 +23,7 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.example.file_picker_next
+        package: com.swarupdev.file_picker_next
         pluginClass: FilePickerNextPlugin
       ios:
         pluginClass: FilePickerNextPlugin

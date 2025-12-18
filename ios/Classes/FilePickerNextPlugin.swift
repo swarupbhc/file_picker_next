@@ -11,12 +11,12 @@ public class FilePickerNextPlugin: NSObject, FlutterPlugin, UIDocumentPickerDele
         let instance = FilePickerNextPlugin()
         
         instance.pickerChannel = FlutterMethodChannel(
-            name: "com.example.file_picker_next/picker",
+            name: "com.swarupdev.file_picker_next/picker",
             binaryMessenger: registrar.messenger()
         )
         
         instance.downloadChannel = FlutterMethodChannel(
-            name: "com.example.file_picker_next/download",
+            name: "com.swarupdev.file_picker_next/download",
             binaryMessenger: registrar.messenger()
         )
         
