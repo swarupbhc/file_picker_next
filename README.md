@@ -22,7 +22,7 @@ Google Play now rejects apps that request `READ_MEDIA_IMAGES` or `READ_MEDIA_VID
 - 🔍 Filter by file extensions
 - 📊 Get file metadata (name, size, path, bytes)
 - 🚀 Simple, straightforward API
-- 📱 Supports Android 5.0+ and iOS 11.0+
+- 📱 Supports Android 5.0+ and iOS 15.0+
 
 ## 📦 Installation
 
@@ -30,7 +30,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  file_picker_next: ^0.1.0
+  file_picker_next: ^0.1.2
 ```
 
 Then run:

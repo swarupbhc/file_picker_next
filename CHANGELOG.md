@@ -1,3 +1,8 @@
+## 0.1.2
+
+* Added iOS podspec file for proper CocoaPods integration.
+* Updated minimum iOS version requirement to 15.0.
+
 ## 0.1.1
 
 * Renamed Android package to `com.swarupdev.file_picker_next`.
